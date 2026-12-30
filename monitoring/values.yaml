@@ -1,6 +1,9 @@
 kube-prometheus-stack:
   grafana:
     enabled: false
+    # no helm-test pod (bats image); ArgoCD skips helm test hooks anyway
+    testFramework:
+      enabled: false
   # Node health alerting comes from upstream instead of being hand-written. The groups
   # enabled below cover disk filling up, inode and file-descriptor exhaustion, clock
   # skew, conntrack saturation, CPU/memory/IO saturation, NIC errors and flapping, and

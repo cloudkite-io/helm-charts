@@ -2,10 +2,10 @@ apiVersion: v2
 name: monitoring
 description: Helm chart for Prometheus
 type: application
-version: 0.6.0
+version: 0.7.0
 dependencies:
 - name: kube-prometheus-stack
-  version: 90.0.0
+  version: 96.14.0
   repository: https://prometheus-community.github.io/helm-charts
 - name: version-checker
   version: v0.11.0
