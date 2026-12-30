@@ -2,22 +2,22 @@ apiVersion: v2
 name: monitoring
 description: Helm chart for Prometheus
 type: application
-version: 0.6.0
+version: 0.7.0
 dependencies:
 - name: kube-prometheus-stack
-  version: 90.0.0
+  version: 96.14.0
   repository: https://prometheus-community.github.io/helm-charts
 - name: version-checker
-  version: v0.11.0
+  version: v0.12.0
   repository: https://charts.jetstack.io
 - name: x509-certificate-exporter
-  version: 4.2.0
+  version: 4.2.7
   repository: https://charts.enix.io
 - name: loki
-  version: 7.3.0
+  version: 7.8.0
   repository: https://grafana.github.io/helm-charts
   condition: loki.enabled
 - name: prometheus-blackbox-exporter
-  version: 11.18.0
+  version: 13.0.1
   repository: https://prometheus-community.github.io/helm-charts
   condition: prometheus-blackbox-exporter.enabled
